@@ -6,9 +6,9 @@ I like turning messy problems into working products. Right now, I am most curiou
 
 ## What I'm working on
 
-- **SparkPTE** — shaping a development-stage PTE preparation mobile product across product behavior, content architecture, scoring, validation, reliability, and physical Android acceptance.
-- **Waypoint Voice Lab** — building a real-time travel-support Voice AI system to learn more about deterministic tool use, failure handling, observability, and evaluation.
-- **Engineering fundamentals** — strengthening DSA, core CS, debugging, testing, and code review so I can understand and improve the systems I build.
+- **SparkPTE** -> shaping a development-stage PTE preparation mobile product across product behavior, content architecture, scoring, validation, reliability, and physical Android acceptance.
+- **Waypoint Voice Lab** -> building a real-time travel-support Voice AI system to learn more about deterministic tool use, failure handling, observability, and evaluation.
+- **Engineering fundamentals** -> strengthening DSA, core CS, debugging, testing, and code review so I can understand and improve the systems I build.
 
 ## Experience
 
