@@ -20,4 +20,4 @@ Software engineer intern at Tsubasa Technologies · AI engineering intern (found
 
 ## Find me
 
-[Portfolio](https://heyparth.tech) · [Resume](https://heyparth.tech/resume.pdf) · [X](https://x.com/etherealCypher) · [LinkedIn](https://www.linkedin.com/in/parthbisht) · [YouTube](https://www.youtube.com/@parthbuildsAI)
+[Portfolio](https://heyparth.tech) · [Resume](https://heyparth.tech/resume.pdf) · [X](https://x.com/parthcreates) · [LinkedIn](https://www.linkedin.com/in/parthbisht) · [YouTube](https://www.youtube.com/@parthbuildsAI)
