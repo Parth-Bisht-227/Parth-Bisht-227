@@ -1,12 +1,15 @@
 # hey, I'm Parth 👋
 
-I turn everyday annoyances into apps. I build with AI, learn as I go, and share what works and what breaks.
+I like building things with AI. Not just random side projects, but stuff that actually solves a problem.
+
+My goal is to make products people actually use and (happily) pay for. 😇
 
 **Now:** [Hushbook](https://hushbook.web.app), a private expense tracker that reads your bank statement on your own device. [Demo](https://youtu.be/_mfUK-0UiUk) · [Code](https://github.com/Parth-Bisht-227/hushbook)
 
 ## Also built
 
 - [Pocketplan](https://github.com/Parth-Bisht-227/pocketplan-decoy-exp): an A/B test of decoy pricing (mostly simulated traffic), plus an agent skill that won't call a winner while a guardrail metric is losing ([demo](https://youtu.be/nbGsCTPUQUU))
+- [Horror Files](https://thehorrorfiles.vercel.app): an interactive Indian-gothic mystery with AI voice performances
 - [Waypoint Voice Lab](https://github.com/Parth-Bisht-227/waypoint-voice-ai): a multilingual voice agent for travel support
 - [BrainDump](https://github.com/Parth-Bisht-227/braindump): turns spoken thoughts into tasks and reminders you approve first (in progress)
 - SparkPTE: a PTE preparation app I helped build at Tsubasa
